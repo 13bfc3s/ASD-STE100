@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "asd-ste100/review-report.schema.json",
+  "title": "STE review report",
+  "description": "Machine form of stages/03_review/output/review.md. Rule IDs are this repository's (see NOTICE.md).",
+  "type": "object",
+  "required": ["document", "lexicon", "lint", "findings", "meaning_check", "verdict"],
+  "additionalProperties": false,
+  "properties": {
+    "document": {
+      "type": "object",
+      "required": ["final", "source"],
+      "properties": {
+        "title": {"type": "string"},
+        "final": {"type": "string", "description": "path of the reviewed text"},
+        "source": {"type": "string", "description": "path of the source text"},
+        "reviewer": {"type": "string"},
+        "date": {"type": "string", "format": "date"}
+      }
+    },
+    "lexicon": {
+      "enum": ["working", "official"],
+      "description": "the lexicon that ste_lint.py reported"
+    },
+    "lint": {
+      "type": "object",
+      "description": "the summary object from ste_lint.py --strict-vocab --json",
+      "required": ["verdict", "counts"],
+      "properties": {
+        "verdict": {"type": "string"},
+        "counts": {
+          "type": "object",
+          "required": ["error", "warn", "advice"],
+          "properties": {
+            "error": {"type": "integer", "minimum": 0},
+            "warn": {"type": "integer", "minimum": 0},
+            "advice": {"type": "integer", "minimum": 0}
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["unit", "rule", "before", "after", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "unit": {"type": "string", "description": "unit ID from the brief, or a line number"},
+          "rule": {"type": "string", "pattern": "^STE-[A-Z]+-[0-9]{2}$"},
+          "check": {"type": "string", "description": "linter check ID, if the linter found it"},
+          "before": {"type": "string"},
+          "after": {"type": "string"},
+          "status": {"enum": ["fixed", "open", "accepted"]},
+          "reason": {"type": "string", "description": "required in practice when status is accepted"}
+        }
+      }
+    },
+    "meaning_check": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["unit", "same_meaning"],
+        "properties": {
+          "unit": {"type": "string"},
+          "same_meaning": {"type": "boolean"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "verdict": {
+      "enum": ["compliant-official", "compliant-working-lexicon", "not-compliant"],
+      "description": "compliant-official only with lexicon=official, zero open findings and a lint verdict of pass"
+    }
+  }
+}

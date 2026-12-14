@@ -1,0 +1,132 @@
+# Common unapproved words and phrases, with approved alternatives. NOT the official ASD-STE100 dictionary.
+# Each alternative is plain STE, so a rewrite to it is safe. See CONTEXT.md.
+term,pos,rule,use_instead,example_bad,example_good
+accomplish,v,STE-W-01,DO,Accomplish the test.,Do the test.
+achieve,v,STE-W-01,GET / MAKE,Achieve a gap of 2 mm.,Make a gap of 2 mm.
+acquire,v,STE-W-01,GET,Acquire a new seal.,Get a new seal.
+activate,v,STE-W-01,START / SET ... TO ON,Activate the pump.,Start the pump.
+adhere,v,STE-W-01,OBEY / ATTACH,Adhere to the limits.,Obey the limits.
+alter,v,STE-W-01,CHANGE,Do not alter the setting.,Do not change the setting.
+ascertain,v,STE-W-01,MAKE SURE / FIND,Ascertain that the pin is engaged.,Make sure that the pin is engaged.
+assist,v,STE-W-01,HELP,Assist the operator.,Help the operator.
+attempt,v,STE-W-01,TRY,Do not attempt to open the unit.,Do not try to open the unit.
+cease,v,STE-W-01,STOP,Cease operation.,Stop the operation.
+check,v,STE-W-01,EXAMINE / MAKE SURE THAT / DO A TEST,Check the hose for leaks.,Examine the hose for leaks.
+commence,v,STE-W-01,START / BEGIN,Commence the test.,Start the test.
+complete,v,STE-W-01,DO / FINISH,Complete the procedure.,Do the procedure.
+comply,v,STE-W-01,OBEY,Comply with the instructions.,Obey the instructions.
+consist of,v,STE-W-01,HAVE / CONTAIN,The kit consists of three parts.,The kit has three parts.
+constitute,v,STE-W-01,BE,This constitutes a hazard.,This is a hazard.
+demonstrate,v,STE-W-01,SHOW,The test demonstrates the leak.,The test shows the leak.
+depress,v,STE-W-01,PUSH,Depress the button.,Push the button.
+determine,v,STE-W-01,FIND / MAKE SURE,Determine the cause.,Find the cause.
+discontinue,v,STE-W-01,STOP,Discontinue use.,Stop the use of the unit.
+eliminate,v,STE-W-01,REMOVE / PREVENT,Eliminate the air.,Remove the air.
+employ,v,STE-W-01,USE,Employ a soft brush.,Use a soft brush.
+ensure,v,STE-W-01,MAKE SURE,Ensure that the valve is closed.,Make sure that the valve is closed.
+establish,v,STE-W-01,MAKE / FIND,Establish the cause.,Find the cause.
+evaluate,v,STE-W-01,EXAMINE,Evaluate the damage.,Examine the damage.
+exhibit,v,STE-W-01,SHOW,The part exhibits wear.,The part shows wear.
+facilitate,v,STE-W-01,HELP,This facilitates removal.,This helps you remove the part.
+furnish,v,STE-W-01,GIVE / SUPPLY,Furnish the data.,Give the data.
+illustrate,v,STE-W-01,SHOW,Figure 2 illustrates the panel.,Figure 2 shows the panel.
+implement,v,STE-W-01,DO / USE,Implement the change.,Do the change.
+indicate,v,STE-W-01,SHOW,The gauge indicates the pressure.,The gauge shows the pressure.
+initiate,v,STE-W-01,START,Initiate the test.,Start the test.
+inspect,v,STE-W-01,EXAMINE,Inspect the seal.,Examine the seal.
+locate,v,STE-W-01,FIND / BE (is located → IS),The valve is located on the left side.,The valve is on the left side.
+maintain,v,STE-W-01,KEEP,Maintain the pressure.,Keep the pressure constant.
+modify,v,STE-W-01,CHANGE,Do not modify the unit.,Do not change the unit.
+necessitate,v,STE-W-01,MAKE NECESSARY / MUST,This necessitates removal.,You must remove the unit.
+need,v,STE-W-01,MUST / NECESSARY,You need to remove the cover.,You must remove the cover.
+notify,v,STE-W-01,TELL,Notify the supervisor.,Tell the supervisor.
+observe,v,STE-W-01,OBEY / MONITOR,Observe all precautions.,Obey all the safety precautions.
+obtain,v,STE-W-01,GET,Obtain a sample.,Get a sample.
+perform,v,STE-W-01,DO,Perform the test.,Do the test.
+permit,v,STE-W-01,LET,Permit the oil to drain.,Let the oil drain.
+place,v,STE-W-01,PUT,Place the unit on the bench.,Put the unit on the bench.
+possess,v,STE-W-01,HAVE,The unit possesses two ports.,The unit has two ports.
+proceed,v,STE-W-01,GO / CONTINUE,Proceed to step 5.,Go to step 5.
+provide,v,STE-W-01,GIVE / SUPPLY,The pump provides pressure.,The pump supplies pressure.
+reassemble,v,STE-W-01,INSTALL,Reassemble the unit.,Install the parts of the unit again.
+receive,v,STE-W-01,GET,You will receive an alert.,You will get an alert.
+reduce,v,STE-W-01,DECREASE,Reduce the speed.,Decrease the speed.
+remain,v,STE-W-01,STAY,Remain clear of the propeller.,Stay away from the propeller.
+render,v,STE-W-01,MAKE,This renders the unit unserviceable.,This makes the unit unserviceable.
+require,v,STE-W-01,MUST / NECESSARY,A torque wrench is required.,A torque wrench is necessary.
+retain,v,STE-W-01,KEEP,Retain the bolts.,Keep the bolts.
+retrieve,v,STE-W-01,GET,Retrieve the data.,Get the data.
+rotate,v,STE-W-01,TURN,Rotate the knob clockwise.,Turn the knob clockwise.
+secure,v,STE-W-01,ATTACH / LOCK,Secure the cover.,Attach the cover.
+terminate,v,STE-W-01,STOP,Terminate the test.,Stop the test.
+utilize,v,STE-W-01,USE,Utilize a torque wrench.,Use a torque wrench.
+validate,v,STE-W-01,MAKE SURE,Validate the setting.,Make sure that the setting is correct.
+verify,v,STE-W-01,MAKE SURE,Verify that the light is on.,Make sure that the light is on.
+additional,adj,STE-W-01,MORE / ANOTHER,Install additional washers.,Install more washers.
+adequate,adj,STE-W-01,SATISFACTORY,Make sure that the clearance is adequate.,Make sure that the clearance is satisfactory.
+adjacent,adj,STE-W-01,NEAR / NEXT TO,the adjacent panel,the panel next to it
+appropriate,adj,STE-W-01,APPLICABLE / CORRECT,Use the appropriate tool.,Use the applicable tool.
+entire,adj,STE-W-01,ALL / FULL,Clean the entire surface.,Clean all of the surface.
+following,adj,STE-W-01,THAT FOLLOWS / THESE,Do the following steps.,Do the steps that follow.
+numerous,adj,STE-W-01,MANY,numerous cracks,many cracks
+sufficient,adj,STE-W-01,SATISFACTORY / ENOUGH,sufficient clearance,satisfactory clearance
+various,adj,STE-W-01,DIFFERENT,various sizes,different sizes
+however,adv,STE-W-01,BUT,"However, the valve stays open.","But the valve stays open."
+initially,adv,STE-W-01,FIRST,Initially remove the cover.,First remove the cover.
+previously,adv,STE-W-01,BEFORE,the previously removed bolts,the bolts that you removed before
+subsequently,adv,STE-W-01,AFTER / THEN,Subsequently install the cover.,Then install the cover.
+thoroughly,adv,STE-W-01,CAREFULLY / FULLY,Clean the filter thoroughly.,Clean the filter carefully.
+very,adv,STE-WP-02,a specific value (or delete),a very small gap,a gap of less than 0.1 mm
+via,prep,STE-W-01,THROUGH,Drain the oil via the port.,Drain the oil through the port.
+upon,prep,STE-W-01,ON / WHEN,Upon completion,When you complete the procedure
+within,prep,STE-W-01,IN,within 5 minutes,in 5 minutes
+whether,conj,STE-W-01,IF,Find whether the light is on.,Find if the light is on.
+prior to,prep,STE-W-01,BEFORE,Prior to removal,Before you remove the unit
+in order to,prep,STE-W-01,TO,In order to drain the tank,To drain the tank
+in the event that,conj,STE-W-01,IF,In the event that the seal leaks,If the seal leaks
+in excess of,prep,STE-W-01,MORE THAN,in excess of 50 kPa,more than 50 kPa
+due to,prep,STE-W-01,BECAUSE OF,due to wear,because of wear
+able to,adj,STE-W-01,CAN,You will be able to see the mark.,You can see the mark.
+shall,v,STE-V-07,MUST / WILL,The operator shall wear gloves.,Wear gloves.
+should,v,STE-V-07,MUST (or a direct command),You should close the valve.,Close the valve.
+might,v,STE-V-07,CAN,The seal might leak.,The seal can leak.
+would,v,STE-V-07,WILL (or rewrite),This would cause damage.,This will cause damage.
+ought,v,STE-V-07,MUST,You ought to replace it.,Replace it.
+carry out,phrasal v,STE-V-06,DO,Carry out the test.,Do the test.
+set up,phrasal v,STE-V-06,PREPARE / INSTALL,Set up the equipment.,Prepare the equipment.
+fill in,phrasal v,STE-V-06,WRITE,Fill in the form.,Write the data on the form.
+fill out,phrasal v,STE-V-06,WRITE,Fill out the record.,Write the data in the record.
+find out,phrasal v,STE-V-06,FIND / MAKE SURE,Find out the cause.,Find the cause.
+put back,phrasal v,STE-V-06,INSTALL,Put back the cover.,Install the cover.
+take off,phrasal v,STE-V-06,REMOVE,Take off the cover.,Remove the cover.
+take out,phrasal v,STE-V-06,REMOVE,Take out the filter.,Remove the filter.
+turn on,phrasal v,STE-V-06,START / SET ... TO ON,Turn on the pump.,Start the pump.
+turn off,phrasal v,STE-V-06,STOP / SET ... TO OFF,Turn off the pump.,Stop the pump.
+switch on,phrasal v,STE-V-06,SET ... TO ON / START,Switch on the light.,Set the LIGHT switch to ON.
+switch off,phrasal v,STE-V-06,SET ... TO OFF / STOP,Switch off the light.,Set the LIGHT switch to OFF.
+shut down,phrasal v,STE-V-06,STOP,Shut down the engine.,Stop the engine.
+shut off,phrasal v,STE-V-06,STOP / CLOSE,Shut off the fuel.,Close the fuel valve.
+look into,phrasal v,STE-V-06,EXAMINE,Look into the fault.,Examine the fault.
+go over,phrasal v,STE-V-06,EXAMINE,Go over the results.,Examine the results.
+check out,phrasal v,STE-V-06,EXAMINE,Check out the unit.,Examine the unit.
+bring about,phrasal v,STE-V-06,CAUSE,This can bring about a leak.,This can cause a leak.
+hook up,phrasal v,STE-V-06,CONNECT,Hook up the hose.,Connect the hose.
+hand over,phrasal v,STE-V-06,GIVE,Hand over the tool.,Give the tool.
+pick up,phrasal v,STE-V-06,LIFT / GET,Pick up the unit.,Lift the unit.
+line up,phrasal v,STE-V-06,ALIGN,Line up the marks.,Align the marks.
+tighten up,phrasal v,STE-V-06,TIGHTEN,Tighten up the nut.,Tighten the nut.
+clean up,phrasal v,STE-V-06,CLEAN,Clean up the spill.,Clean the area of the spill.
+back off,phrasal v,STE-V-06,LOOSEN,Back off the nut.,Loosen the nut.
+come off,phrasal v,STE-V-06,BECOME LOOSE / FALL,The cap can come off.,The cap can become loose.
+and/or,conj,STE-WP-07,OR (or write each case),Clean and/or replace the filter.,"Clean the filter. If it is damaged, replace it."
+etc.,abbr,STE-WP-07,list all of the items,"screws, washers, etc.","the screws, the washers and the spacers"
+e.g.,abbr,STE-WP-07,FOR EXAMPLE,"a solvent, e.g. alcohol","a solvent, for example alcohol"
+i.e.,abbr,STE-WP-07,THAT IS (or rewrite),"the inlet, i.e. the top port",the inlet (the top port)
+colour,n,STE-W-09,COLOR,Note the colour.,Record the color.
+aluminium,n,STE-W-09,ALUMINUM,aluminium cover,aluminum cover
+centre,n,STE-W-09,CENTER,centre panel,center panel
+tyre,n,STE-W-09,TIRE,Examine the tyre.,Examine the tire.
+grey,adj,STE-W-09,GRAY,grey wire,gray wire
+metre,n,STE-W-09,METER,1 metre,1 meter
+litre,n,STE-W-09,LITER,2 litres,2 liters
+labelled,adj,STE-W-09,LABELED,the labelled hose,the labeled hose

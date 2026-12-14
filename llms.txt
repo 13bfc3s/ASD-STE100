@@ -1,0 +1,21 @@
+# ASD-STE100 for agents
+
+> Reference workspace for writing and checking ASD-STE100 Simplified Technical English (STE). Unofficial restatement of the writing rules, a working lexicon, a three-stage pipeline and a checker. Start with AGENTS.md.
+
+## Start
+
+- [AGENTS.md](AGENTS.md): routing by task
+- [_shared/quick-reference.md](_shared/quick-reference.md): every rule and substitution in one file; usable as a system prompt
+- [NOTICE.md](NOTICE.md): status and authority
+
+## Rules
+
+- [_shared/CONTEXT.md](_shared/CONTEXT.md): index of the rule files
+- [_shared/rules.json](_shared/rules.json): machine-readable rule register
+
+## Optional
+
+- [_shared/rewriting-playbook.md](_shared/rewriting-playbook.md): fixes by symptom
+- [_shared/checklist.md](_shared/checklist.md): review checklist
+- [_shared/examples.md](_shared/examples.md): worked rewrites
+- [_shared/lexicon/CONTEXT.md](_shared/lexicon/CONTEXT.md): lexicon files and precedence

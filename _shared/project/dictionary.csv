@@ -1,0 +1,7 @@
+# Project dictionary: technical names (TN) and technical verbs (TV) registered for this project.
+# kind: TN or TV. category: the number from _shared/lexicon/technical-names.md or technical-verbs.md.
+# short_form: the short name or abbreviation used after first use (STE-NC-02, STE-WP-05). Leave empty if none.
+term,kind,category,short_form,note
+landing gear,TN,2,,example entry: replace with your project's terms
+torque wrench,TN,3,,example entry
+ream,TV,1,,example entry

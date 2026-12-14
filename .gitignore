@@ -1,0 +1,12 @@
+# Licensed official dictionary exports stay local
+_shared/lexicon/official/*
+!_shared/lexicon/official/README.md
+
+# Per-run products: keep the folders, not the files
+stages/*/output/*
+!stages/*/output/.gitkeep
+stages/01_brief/input/*
+!stages/01_brief/input/.gitkeep
+
+__pycache__/
+*.pyc

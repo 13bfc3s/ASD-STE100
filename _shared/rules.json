@@ -1,0 +1,728 @@
+{
+  "generated_by": "_tools/build.py — do not edit by hand",
+  "source": "_shared/spec/*.md",
+  "note": "Rule IDs are this repository's own, not official ASD-STE100 rule numbers. See NOTICE.md.",
+  "sections": [
+    {
+      "number": "00",
+      "title": "About STE: scope, principles, how to read the rules",
+      "file": "_shared/spec/00-about-ste.md"
+    },
+    {
+      "number": "01",
+      "title": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "number": "02",
+      "title": "Noun clusters",
+      "file": "_shared/spec/02-noun-clusters.md"
+    },
+    {
+      "number": "03",
+      "title": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "number": "04",
+      "title": "Sentences",
+      "file": "_shared/spec/04-sentences.md"
+    },
+    {
+      "number": "05",
+      "title": "Procedural writing",
+      "file": "_shared/spec/05-procedures.md"
+    },
+    {
+      "number": "06",
+      "title": "Descriptive writing",
+      "file": "_shared/spec/06-descriptive-writing.md"
+    },
+    {
+      "number": "07",
+      "title": "Safety instructions",
+      "file": "_shared/spec/07-safety-instructions.md"
+    },
+    {
+      "number": "08",
+      "title": "Punctuation and word counts",
+      "file": "_shared/spec/08-punctuation-and-word-counts.md"
+    },
+    {
+      "number": "09",
+      "title": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    }
+  ],
+  "rules": [
+    {
+      "id": "STE-W-01",
+      "title": "Use only approved words, technical names and technical verbs",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint UNAPPROVED_WORD, UNKNOWN_WORD; review",
+      "lint": [
+        "UNAPPROVED_WORD",
+        "UNKNOWN_WORD"
+      ],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-02",
+      "title": "Use an approved word only as its approved part of speech",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-03",
+      "title": "Use an approved word only with its approved meaning",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-04",
+      "title": "Use only the approved forms of verbs and adjectives",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint UNKNOWN_WORD; review",
+      "lint": [
+        "UNKNOWN_WORD"
+      ],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-05",
+      "title": "Use a word as a technical name only if it is in a technical-name category",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-06",
+      "title": "Use a technical name only as a noun or a modifier, never as a verb",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-07",
+      "title": "Use a word as a technical verb only if it is in a technical-verb category",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-08",
+      "title": "Use a technical verb only as a verb",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-W-09",
+      "title": "Use American English spelling",
+      "severity": "warn",
+      "applies": [
+        "all"
+      ],
+      "check": "lint UNAPPROVED_WORD; review",
+      "lint": [
+        "UNAPPROVED_WORD"
+      ],
+      "review": true,
+      "section": "Words: approved words, technical names, technical verbs",
+      "file": "_shared/spec/01-words.md"
+    },
+    {
+      "id": "STE-NC-01",
+      "title": "Do not make noun clusters of more than three words",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint NOUN_CLUSTER; review",
+      "lint": [
+        "NOUN_CLUSTER"
+      ],
+      "review": true,
+      "section": "Noun clusters",
+      "file": "_shared/spec/02-noun-clusters.md"
+    },
+    {
+      "id": "STE-NC-02",
+      "title": "Make a long cluster clear with prepositions, a short name or hyphens",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Noun clusters",
+      "file": "_shared/spec/02-noun-clusters.md"
+    },
+    {
+      "id": "STE-V-01",
+      "title": "Use only the approved verb forms",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint PERFECT_TENSE, PROGRESSIVE",
+      "lint": [
+        "PERFECT_TENSE",
+        "PROGRESSIVE"
+      ],
+      "review": false,
+      "section": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "id": "STE-V-02",
+      "title": "Use the past participle only as an adjective, never with HAVE",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint PERFECT_TENSE",
+      "lint": [
+        "PERFECT_TENSE"
+      ],
+      "review": false,
+      "section": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "id": "STE-V-03",
+      "title": "Use the -ing form only as a modifier in a technical name",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint ING_FORM",
+      "lint": [
+        "ING_FORM"
+      ],
+      "review": false,
+      "section": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "id": "STE-V-04",
+      "title": "Use the active voice",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint PASSIVE; review",
+      "lint": [
+        "PASSIVE"
+      ],
+      "review": true,
+      "section": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "id": "STE-V-05",
+      "title": "Use a verb, not a noun, to give an action",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint NOMINALIZATION; review",
+      "lint": [
+        "NOMINALIZATION"
+      ],
+      "review": true,
+      "section": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "id": "STE-V-06",
+      "title": "Do not use phrasal verbs",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint UNAPPROVED_WORD; review",
+      "lint": [
+        "UNAPPROVED_WORD"
+      ],
+      "review": true,
+      "section": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "id": "STE-V-07",
+      "title": "Use CAN, MUST and WILL; do not use SHALL, SHOULD, MIGHT, WOULD or OUGHT",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint UNAPPROVED_WORD",
+      "lint": [
+        "UNAPPROVED_WORD"
+      ],
+      "review": false,
+      "section": "Verbs",
+      "file": "_shared/spec/03-verbs.md"
+    },
+    {
+      "id": "STE-S-01",
+      "title": "Write short sentences, with one topic in each sentence",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint SENTENCE_LENGTH; review",
+      "lint": [
+        "SENTENCE_LENGTH"
+      ],
+      "review": true,
+      "section": "Sentences",
+      "file": "_shared/spec/04-sentences.md"
+    },
+    {
+      "id": "STE-S-02",
+      "title": "Do not leave out words to make text shorter",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Sentences",
+      "file": "_shared/spec/04-sentences.md"
+    },
+    {
+      "id": "STE-S-03",
+      "title": "Use a vertical list for complex text",
+      "severity": "warn",
+      "applies": [
+        "all"
+      ],
+      "check": "lint LIST_CANDIDATE; review",
+      "lint": [
+        "LIST_CANDIDATE"
+      ],
+      "review": true,
+      "section": "Sentences",
+      "file": "_shared/spec/04-sentences.md"
+    },
+    {
+      "id": "STE-S-04",
+      "title": "Use connecting words to join sentences that have related topics",
+      "severity": "advice",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Sentences",
+      "file": "_shared/spec/04-sentences.md"
+    },
+    {
+      "id": "STE-P-01",
+      "title": "Write instructions of no more than 20 words",
+      "severity": "error",
+      "applies": [
+        "procedure"
+      ],
+      "check": "lint SENTENCE_LENGTH",
+      "lint": [
+        "SENTENCE_LENGTH"
+      ],
+      "review": false,
+      "section": "Procedural writing",
+      "file": "_shared/spec/05-procedures.md"
+    },
+    {
+      "id": "STE-P-02",
+      "title": "Write one instruction in each sentence, unless the actions occur at the same time",
+      "severity": "error",
+      "applies": [
+        "procedure"
+      ],
+      "check": "lint MULTI_INSTRUCTION; review",
+      "lint": [
+        "MULTI_INSTRUCTION"
+      ],
+      "review": true,
+      "section": "Procedural writing",
+      "file": "_shared/spec/05-procedures.md"
+    },
+    {
+      "id": "STE-P-03",
+      "title": "Write instructions in the imperative (command) form",
+      "severity": "error",
+      "applies": [
+        "procedure"
+      ],
+      "check": "lint IMPERATIVE; review",
+      "lint": [
+        "IMPERATIVE"
+      ],
+      "review": true,
+      "section": "Procedural writing",
+      "file": "_shared/spec/05-procedures.md"
+    },
+    {
+      "id": "STE-P-04",
+      "title": "Put a condition before the instruction, and separate them with a comma",
+      "severity": "error",
+      "applies": [
+        "procedure"
+      ],
+      "check": "lint CONDITION_COMMA; review",
+      "lint": [
+        "CONDITION_COMMA"
+      ],
+      "review": true,
+      "section": "Procedural writing",
+      "file": "_shared/spec/05-procedures.md"
+    },
+    {
+      "id": "STE-P-05",
+      "title": "Use notes only to give information, not instructions",
+      "severity": "error",
+      "applies": [
+        "note"
+      ],
+      "check": "lint NOTE_INSTRUCTION; review",
+      "lint": [
+        "NOTE_INSTRUCTION"
+      ],
+      "review": true,
+      "section": "Procedural writing",
+      "file": "_shared/spec/05-procedures.md"
+    },
+    {
+      "id": "STE-D-01",
+      "title": "Write descriptive sentences of no more than 25 words",
+      "severity": "error",
+      "applies": [
+        "description"
+      ],
+      "check": "lint SENTENCE_LENGTH",
+      "lint": [
+        "SENTENCE_LENGTH"
+      ],
+      "review": false,
+      "section": "Descriptive writing",
+      "file": "_shared/spec/06-descriptive-writing.md"
+    },
+    {
+      "id": "STE-D-02",
+      "title": "Give each paragraph one topic, and start it with the topic sentence",
+      "severity": "error",
+      "applies": [
+        "description"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Descriptive writing",
+      "file": "_shared/spec/06-descriptive-writing.md"
+    },
+    {
+      "id": "STE-D-03",
+      "title": "Write no more than six sentences in a paragraph",
+      "severity": "error",
+      "applies": [
+        "description"
+      ],
+      "check": "lint PARAGRAPH_LENGTH",
+      "lint": [
+        "PARAGRAPH_LENGTH"
+      ],
+      "review": false,
+      "section": "Descriptive writing",
+      "file": "_shared/spec/06-descriptive-writing.md"
+    },
+    {
+      "id": "STE-D-04",
+      "title": "Give information in a logical sequence, and make the structure visible",
+      "severity": "warn",
+      "applies": [
+        "description"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Descriptive writing",
+      "file": "_shared/spec/06-descriptive-writing.md"
+    },
+    {
+      "id": "STE-SI-01",
+      "title": "Use the correct type of safety instruction",
+      "severity": "error",
+      "applies": [
+        "safety"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Safety instructions",
+      "file": "_shared/spec/07-safety-instructions.md"
+    },
+    {
+      "id": "STE-SI-02",
+      "title": "Start a safety instruction with a clear and simple command",
+      "severity": "error",
+      "applies": [
+        "safety"
+      ],
+      "check": "lint SAFETY_COMMAND; review",
+      "lint": [
+        "SAFETY_COMMAND"
+      ],
+      "review": true,
+      "section": "Safety instructions",
+      "file": "_shared/spec/07-safety-instructions.md"
+    },
+    {
+      "id": "STE-SI-03",
+      "title": "Give a short explanation of the risk",
+      "severity": "error",
+      "applies": [
+        "safety"
+      ],
+      "check": "lint SAFETY_RISK; review",
+      "lint": [
+        "SAFETY_RISK"
+      ],
+      "review": true,
+      "section": "Safety instructions",
+      "file": "_shared/spec/07-safety-instructions.md"
+    },
+    {
+      "id": "STE-SI-04",
+      "title": "Put a safety instruction immediately before the step it applies to, never in a note",
+      "severity": "warn",
+      "applies": [
+        "safety"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Safety instructions",
+      "file": "_shared/spec/07-safety-instructions.md"
+    },
+    {
+      "id": "STE-PU-01",
+      "title": "Do not use semicolons",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint SEMICOLON",
+      "lint": [
+        "SEMICOLON"
+      ],
+      "review": false,
+      "section": "Punctuation and word counts",
+      "file": "_shared/spec/08-punctuation-and-word-counts.md"
+    },
+    {
+      "id": "STE-PU-02",
+      "title": "Use a colon only to introduce a vertical list or after a notice label",
+      "severity": "warn",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Punctuation and word counts",
+      "file": "_shared/spec/08-punctuation-and-word-counts.md"
+    },
+    {
+      "id": "STE-PU-03",
+      "title": "Use parentheses only for references, identifiers, abbreviations and displayed text",
+      "severity": "warn",
+      "applies": [
+        "all"
+      ],
+      "check": "lint PARENTHESES; review",
+      "lint": [
+        "PARENTHESES"
+      ],
+      "review": true,
+      "section": "Punctuation and word counts",
+      "file": "_shared/spec/08-punctuation-and-word-counts.md"
+    },
+    {
+      "id": "STE-PU-04",
+      "title": "Use a hyphen to join words that act as one modifier",
+      "severity": "advice",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Punctuation and word counts",
+      "file": "_shared/spec/08-punctuation-and-word-counts.md"
+    },
+    {
+      "id": "STE-PU-05",
+      "title": "Count words the same way every time",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint SENTENCE_LENGTH",
+      "lint": [
+        "SENTENCE_LENGTH"
+      ],
+      "review": false,
+      "section": "Punctuation and word counts",
+      "file": "_shared/spec/08-punctuation-and-word-counts.md"
+    },
+    {
+      "id": "STE-WP-01",
+      "title": "Use one term for one item, and use it consistently",
+      "severity": "warn",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    },
+    {
+      "id": "STE-WP-02",
+      "title": "Be as specific as possible",
+      "severity": "warn",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    },
+    {
+      "id": "STE-WP-03",
+      "title": "Do not use slang, jargon, idioms, humor or contractions",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint CONTRACTION; review",
+      "lint": [
+        "CONTRACTION"
+      ],
+      "review": true,
+      "section": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    },
+    {
+      "id": "STE-WP-04",
+      "title": "Make each pronoun refer clearly to one noun",
+      "severity": "advice",
+      "applies": [
+        "all"
+      ],
+      "check": "lint PRONOUN_REF; review",
+      "lint": [
+        "PRONOUN_REF"
+      ],
+      "review": true,
+      "section": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    },
+    {
+      "id": "STE-WP-05",
+      "title": "Write the full term at the first use of an abbreviation",
+      "severity": "warn",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    },
+    {
+      "id": "STE-WP-06",
+      "title": "Use IF for a condition and WHEN for a time or an event",
+      "severity": "advice",
+      "applies": [
+        "all"
+      ],
+      "check": "review",
+      "lint": [],
+      "review": true,
+      "section": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    },
+    {
+      "id": "STE-WP-07",
+      "title": "Do not use \"and/or\", \"etc.\" or Latin abbreviations",
+      "severity": "error",
+      "applies": [
+        "all"
+      ],
+      "check": "lint UNAPPROVED_WORD",
+      "lint": [
+        "UNAPPROVED_WORD"
+      ],
+      "review": false,
+      "section": "Writing practices",
+      "file": "_shared/spec/09-writing-practices.md"
+    }
+  ]
+}
